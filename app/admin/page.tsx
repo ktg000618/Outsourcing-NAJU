@@ -154,7 +154,7 @@ export default async function AdminPage() {
       )}
       <p className="mt-8 text-caption text-ink-faint">
         제목을 누르면 수정. 저장하면 사이트 「소식」에 바로 반영됩니다. 사진은
-        글당 3장, 5MB 까지.
+        글당 3장, 30MB 까지.
       </p>
     </div>
   );
