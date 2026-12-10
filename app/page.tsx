@@ -61,9 +61,9 @@ export default async function HomePage() {
                   position: "object-center",
                 },
                 {
-                  src: "/images/jeolgutdae-bloom.jpg",
+                  src: "/images/jeolgutdae-bud.jpg",
                   alt: "밭에서 꽃봉오리를 맺은 절굿대",
-                  position: "object-[50%_38%]",
+                  position: "object-[62%_50%]",
                 },
               ]}
             />

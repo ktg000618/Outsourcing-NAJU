@@ -27,16 +27,28 @@ export const metadata: Metadata = {
 
 const mapQuery = encodeURIComponent(`${site.address} ${site.name}`);
 
-/* 체험 사진은 얼굴이 들어오지 않는 두 컷만. 나머지 자료 사진은 참가자 얼굴이 정면으로 크게 나와 초상권 동의 없이는 못 올린다. */
-/* 체험 사진은 클라이언트 체험 자료(바람떡 만들기)에서. 얼굴이 나오는 교육 사진은 초상권 동의 없이 못 올린다. */
-const experiencePhotos = [
+/*
+  체험 사진은 대표님이 2026-12-10 보낸 바람떡 체험 현장·완성 사진. 이전 두 컷(제조 장면·문양 찍은 떡)은
+  바람떡 체험이 아니라는 대표님 지적으로 뺐다. 참가자 얼굴이 나오는 컷 게시는 리더 결정(2026-12-10).
+*/
+const experiencePhotos: { src: string; alt: string; position?: string }[] = [
   {
-    src: "/images/making-hands.jpg",
-    alt: "장갑 낀 손으로 초록 절굿대 반죽을 틀에 펴고 있다",
+    src: "/images/experience-family.jpg",
+    alt: "앞치마를 두른 아이와 어른이 탁자에서 바람떡을 빚고 있다",
   },
   {
-    src: "/images/baramtteok-box.jpg",
-    alt: "상자에 담은 색색의 바람떡",
+    src: "/images/experience-school.jpg",
+    alt: "학교 교실에서 학생들이 떡 반죽을 밀고 앙금을 올리고 있다",
+  },
+  {
+    src: "/images/baramtteok-plate.jpg",
+    alt: "접시에 나란히 놓은 반달 모양 절굿대 바람떡 세 개",
+  },
+  {
+    /* 세로 사진 — 타일에서는 위쪽 꾸민 떡이 보이게, 크게 보기에서는 전체가 나온다. */
+    src: "/images/baramtteok-decorated.jpg",
+    alt: "꽃 모양으로 꾸민 흰색·노란색 바람떡",
+    position: "object-[50%_25%]",
   },
 ];
 /* 매장 사진은 장면이라 사각. 간판 「절굿대 달토끼」가 통째로 들어오는 위치로 자른다. */
@@ -160,7 +172,7 @@ export default function VisitPage() {
                         fill
                         sizes="(min-width: 1024px) 22vw, 45vw"
                         quality={80}
-                        className="object-cover"
+                        className={`object-cover ${ph.position ?? ""}`}
                       />
                     </LightboxButton>
                   </div>

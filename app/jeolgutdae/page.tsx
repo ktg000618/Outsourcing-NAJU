@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [
       {
-        url: "/og/jeolgutdae-2026-09.jpg",
+        url: "/og/jeolgutdae-2026-12.jpg",
         width: 1200,
         height: 630,
         alt: "꽃봉오리가 맺힌 절굿대 밭",
@@ -57,13 +57,13 @@ export default function JeolgutdaePage() {
       <div className="mx-auto max-w-6xl px-5 pt-12 lg:px-8 lg:pt-16">
         <div className="photo aspect-3/2">
           <Image
-            src="/images/jeolgutdae-bloom.jpg"
+            src="/images/jeolgutdae-bud.jpg"
             alt="둥근 꽃봉오리가 맺힌 절굿대 밭"
             fill
             priority
             sizes="(min-width: 1200px) 1152px, 100vw"
             quality={80}
-            className="object-cover"
+            className="object-cover object-[60%_50%]"
           />
         </div>
         <p className="mt-3 text-caption text-ink-faint">

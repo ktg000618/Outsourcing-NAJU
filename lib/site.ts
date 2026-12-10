@@ -830,6 +830,7 @@ export const history = [
     year: "2024",
     items: ["나주시 고향사랑 답례품 선정"],
   },
+  { year: "2026", items: ["나주시장 표창 (사회연대경제 활성화 기여)"] },
 ] as const;
 
 /**
@@ -943,6 +944,17 @@ export const credentials: {
     },
   },
   {
+    label: "나주시장 표창",
+    detail: "2026년 11월 7일 · 사회연대경제 활성화 기여",
+    /* 대표님이 2026-12-10 카톡으로 보낸 표창패 사진 — 비스듬히 찍혀 금테 안쪽만 원근 보정해 잘랐다. */
+    image: {
+      src: "/images/award-2026.jpg",
+      alt: "나주시장 표창패 — 농업회사법인 주식회사 절굿대, 제26811호, 2026년 11월 7일",
+      width: 1100,
+      height: 1540,
+    },
+  },
+  {
     label: "상표등록",
     detail: "제40-2515456호 · 2026년 지식재산처",
     image: {
@@ -992,8 +1004,8 @@ export const press: {
       "절굿대 잎을 따서 말리고 찧는 느린 과정을 바흐의 샤콘에 빗댄 허북구 농학박사의 칼럼. 「기다림이 풍미를 만든다」고 적었습니다.",
     url: "http://jnnews.co.kr/m/view.php?idx=414956",
     image: {
-      src: "/images/jeolgutdae-closeup.jpg",
-      alt: "절굿대 잎과 꽃봉오리",
+      src: "/images/jeolgutdae-flower.jpg",
+      alt: "남보라색 절굿대 꽃",
     },
   },
   {
@@ -1004,8 +1016,8 @@ export const press: {
       "월간 디지털농업 2월호 「남도의 곳간」. 설 명절과 이바지 음식이던 절굿대떡의 유래, 분추라 불리던 풀의 내력, 김은아·김화수 부부가 되살린 과정을 사진과 함께 실었습니다.",
     url: "https://www.dnong.co.kr/sub21/sub1_1.php?smenu=sub21&ar_id=40002023020003",
     image: {
-      src: "/images/jeolgutdae-bloom.jpg",
-      alt: "절굿대 꽃",
+      src: "/images/jeolgutdae-bud.jpg",
+      alt: "절굿대 꽃봉오리",
     },
   },
   {

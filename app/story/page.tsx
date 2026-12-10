@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: [
       {
-        url: "/og/story-2026-09.jpg",
+        url: "/og/story-2026-12.jpg",
         width: 1200,
         height: 630,
         alt: "밭에서 꽃봉오리를 맺은 절굿대",
@@ -51,6 +51,11 @@ const rows: Row[] = [
     title: "나주시 고향사랑 답례품 선정",
     body: "절굿대떡과 나주배 촉촉오란다가 답례품으로 선정되었습니다.",
   },
+  {
+    when: "2026년",
+    title: "나주시장 표창",
+    body: "사회연대경제 활성화에 기여한 공로로 받았습니다.",
+  },
 ].sort((a, b) => a.when.localeCompare(b.when));
 
 /* 라이트박스 순서 = 증서가 있는 항목 순서. */
@@ -76,14 +81,14 @@ export default function StoryPage() {
         />
         <div className="photo mt-10 aspect-4/3 sm:aspect-16/9 lg:mt-12 lg:aspect-[2.6/1]">
           <Image
-            src="/images/jeolgutdae-bloom.jpg"
+            src="/images/jeolgutdae-bud.jpg"
             alt="밭에서 꽃봉오리를 맺은 절굿대"
             fill
             priority
             fetchPriority="high"
             sizes="(min-width: 1200px) 1152px, 100vw"
             quality={80}
-            className="object-cover object-[50%_35%]"
+            className="object-cover object-[62%_50%]"
           />
         </div>
       </section>
@@ -172,11 +177,11 @@ export default function StoryPage() {
               </p>
             </div>
           </div>
-          {/* 이름의 유래 절이라 잎·꽃 클로즈업. 밭의 사람들은 아래 「씨앗」 절로. */}
+          {/* 이름의 유래 절이라 꽃 클로즈업. 밭의 사람들은 아래 「씨앗」 절로. */}
           <div className="photo aspect-4/5">
             <Image
-              src="/images/jeolgutdae-closeup.jpg"
-              alt="절굿대 잎과 꽃봉오리 클로즈업"
+              src="/images/jeolgutdae-flower.jpg"
+              alt="남보라색으로 둥글게 핀 절굿대 꽃"
               fill
               sizes="(min-width: 1024px) 45vw, 90vw"
               quality={80}
