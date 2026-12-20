@@ -860,15 +860,38 @@ export const experience = {
   /** 진행 순서. 클라이언트 문안과 체험 사진에서 확인된 것만 적는다. */
   /* 클라이언트 체험 자료(바람떡 만들기) 순서 그대로. */
   steps: [
-    { title: "앙금 나누기", detail: "속에 넣을 앙금을 한 개 분량씩 나눕니다." },
-    { title: "밀대로 떡 밀기", detail: "떡 반죽을 밀대로 둥글게 밉니다." },
+    /* 사진은 클라이언트 체험 자료(바람떡만들기 pptx)의 단계별 사진 — 2026-12-10 추가. */
+    {
+      title: "앙금 나누기",
+      detail: "속에 넣을 앙금을 한 개 분량씩 나눕니다.",
+      image: {
+        src: "/images/experience-step-1.jpg",
+        alt: "쟁반 위에 한 개 분량씩 동그랗게 나눠 놓은 앙금",
+      },
+    },
+    {
+      title: "밀대로 떡 밀기",
+      detail: "떡 반죽을 밀대로 둥글게 밉니다.",
+      image: {
+        src: "/images/experience-step-2.jpg",
+        alt: "나무 도마 위에 밀대로 둥글게 민 흰 떡 반죽",
+      },
+    },
     {
       title: "앙금 올려 모양 찍기",
       detail: "앙금을 올려 반달로 접고 바람떡 틀로 찍습니다.",
+      image: {
+        src: "/images/experience-step-3.jpg",
+        alt: "틀로 반달 모양을 찍어 낸 노란 반죽과 바람떡",
+      },
     },
     {
       title: "꾸며서 상자에 담기",
       detail: "예쁘게 꾸민 떡을 상자에 담아 가져갑니다.",
+      image: {
+        src: "/images/experience-step-4.jpg",
+        alt: "하트 무늬 종이를 깐 상자에 담은 흰색·노란색 바람떡",
+      },
     },
   ],
 } as const;
@@ -1028,7 +1051,7 @@ export const press: {
       "전남형 예비사회적기업 절굿대가 사회적협동조합 연리지와 협약해 명절마다 취약계층 어르신께 송편과 수제 식혜를 기증한다는 소식. 지역아동센터 기부와 시식 행사도 함께 다뤘습니다.",
     url: "https://www.civilreporter.co.kr/news/articleView.html?idxno=86124",
     image: {
-      src: "/images/harvest-couple.jpg",
+      src: "/images/owners-standing.jpg",
       alt: "밭에서 절굿대 잎을 거두는 두 사람",
     },
   },

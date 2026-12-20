@@ -1,3 +1,4 @@
+import { newsVideos } from "@/lib/news-videos";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -46,6 +47,7 @@ export default async function NewsPostPage({ params }: Props) {
   const post = await getPublishedPost(id);
   if (!post) notFound();
   const n = post.images.length;
+  const videos = newsVideos[post.id] ?? [];
   /* 이전·다음 글 — 목록과 같은 순서(최신이 앞). 다 읽은 손님이 목록으로 돌아가지 않고 이어 읽는다. */
   const all = await getPublishedPosts();
   const at = all.findIndex((p) => p.id === post.id);
@@ -140,6 +142,28 @@ export default async function NewsPostPage({ params }: Props) {
                   <p key={i}>{linkifyTel(para)}</p>
                 ))}
               </div>
+            )}
+            {/* 영상은 세로로 찍은 것이 대부분이라 본문 폭을 다 쓰지 않고 휴대폰 화면만 한 크기로 둔다. 자동 재생하지 않는다 — 소리가 있다. */}
+            {videos.length > 0 && (
+              <ul
+                aria-label={`영상 ${videos.length}개`}
+                className="mt-8 flex flex-wrap gap-3 lg:gap-5"
+              >
+                {videos.map((v) => (
+                  <li key={v.src} className="photo aspect-9/16 w-full max-w-80">
+                    <video
+                      controls
+                      playsInline
+                      preload="none"
+                      poster={v.poster}
+                      aria-label={v.label}
+                      className="size-full bg-ink object-contain"
+                    >
+                      <source src={v.src} type="video/mp4" />
+                    </video>
+                  </li>
+                ))}
+              </ul>
             )}
             {/* 나머지 사진은 본문 아래 2열 — 첫 장은 위 히어로로 갔다. */}
             {n >= 2 && (

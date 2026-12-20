@@ -39,7 +39,7 @@ export default async function HomePage() {
         <div className="relative isolate overflow-hidden rounded-2xl bg-ink ring-1 ring-inset ring-paper/15 sm:flex sm:aspect-16/10 sm:items-end lg:aspect-[1.79/1]">
           <div className="relative aspect-4/3 w-full sm:absolute sm:inset-0 sm:aspect-auto">
             {/*
-              사진 넷이 이야기 순서로 돈다 — 찻상 위 떡 → 밭의 두 사람 → 손으로 펴는 반죽 → 절굿대 꽃.
+              사진 넷이 이야기 순서로 돈다 — 찻상 위 떡 → 절굿대 밭 → 손으로 펴는 반죽 → 절굿대 꽃봉오리.
               대표 단독 컷(hero-maker-wide)은 간판의 전화번호가 헤드라인과 겹쳐 뺐다.
               object-position 은 모바일 4:3(폭 26% 잘림)과 PC 1.79:1 에서 각각 실측해 잡았다.
             */}
@@ -51,9 +51,10 @@ export default async function HomePage() {
                   position: "object-[50%_85%]",
                 },
                 {
-                  src: "/images/owners-field.jpg",
-                  alt: "절굿대 밭에서 잎을 거두는 두 사람",
-                  position: "object-[50%_40%] lg:object-[50%_45%]",
+                  /* 두 분이 선 사진은 얼굴이 가운데라 PC 에서 헤드라인과 겹친다 — 여기는 밭 전경, 두 분은 체험·매장과 이야기에서. */
+                  src: "/images/field-rows.jpg",
+                  alt: "줄지어 심은 나주의 절굿대 밭",
+                  position: "object-center",
                 },
                 {
                   src: "/images/making-hands.jpg",

@@ -118,8 +118,8 @@ export default function JeolgutdaePage() {
                 caption: "나주의 절굿대 밭",
               },
               {
-                src: "/images/growers-harvest.jpg",
-                alt: "절굿대 잎을 거두는 사람들",
+                src: "/images/harvest-owner.jpg",
+                alt: "절굿대 밭에서 잎을 거두어 바구니에 담는 모습",
                 caption: "잎을 거둡니다",
               },
               {

@@ -215,12 +215,12 @@ export default function StoryPage() {
             </div>
             <div className="photo aspect-[2/1] lg:order-first lg:aspect-4/3">
               <Image
-                src="/images/harvest-couple.jpg"
-                alt="절굿대 밭에서 두 사람이 잎을 거두어 바구니에 담고 있다"
+                src="/images/owners-standing.jpg"
+                alt="절굿대 밭에서 잎 바구니를 든 두 사람"
                 fill
                 sizes="(min-width: 1024px) 45vw, 90vw"
                 quality={80}
-                className="object-cover object-[50%_45%]"
+                className="object-cover object-[50%_25%]"
               />
             </div>
           </div>

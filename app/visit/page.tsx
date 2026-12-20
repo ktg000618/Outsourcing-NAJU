@@ -16,10 +16,10 @@ export const metadata: Metadata = {
   openGraph: {
     images: [
       {
-        url: "/og/visit-2026-09.jpg",
+        url: "/og/visit-2026-12.jpg",
         width: 1200,
         height: 630,
-        alt: "절굿대 밭에서 잎을 거두는 절굿대달토끼 부부",
+        alt: "절굿대 밭에서 잎 바구니를 든 절굿대달토끼 부부",
       },
     ],
   },
@@ -124,14 +124,14 @@ export default function VisitPage() {
         />
         <div className="photo mt-10 aspect-4/3 sm:aspect-16/9 lg:mt-12 lg:aspect-[2.6/1]">
           <Image
-            src="/images/owners-field.jpg"
-            alt="절굿대 밭에서 잎을 거두는 절굿대달토끼 부부"
+            src="/images/owners-standing.jpg"
+            alt="절굿대 밭에서 잎 바구니를 든 절굿대달토끼 부부"
             fill
             priority
             fetchPriority="high"
             sizes="(min-width: 1200px) 1152px, 100vw"
             quality={80}
-            className="object-cover object-[50%_40%]"
+            className="object-cover object-[50%_18%]"
           />
         </div>
       </section>
@@ -220,24 +220,30 @@ export default function VisitPage() {
             title={{ thin: "이렇게 ", black: "진행합니다" }}
             split="inline"
           />
-          {/* 실선 장부 세 줄. 번호는 제목 옆 작은 캡션 — 큰 숫자는 위 연표·페이지 제목과 겨뤘다. */}
+          {/* 단계마다 사진 한 장 — 손이 무엇을 하는지는 글보다 사진이 빠르다(대표님 체험 자료 2026-12-10).
+              폰은 2열, PC 는 한 줄. 번호는 제목 옆 작은 캡션 — 큰 숫자는 위 연표·페이지 제목과 겨뤘다. */}
           <ol
-            className={`mt-9 divide-y divide-ink/10 border-y border-ink/10 lg:grid lg:divide-x lg:divide-y-0 ${experience.steps.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}
+            className={`mt-9 grid grid-cols-2 gap-x-3 gap-y-8 lg:gap-x-5 ${experience.steps.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}
           >
             {experience.steps.map((step, i) => (
-              <li
-                key={step.title}
-                className="py-5 lg:px-8 lg:py-6 lg:first:pl-0 lg:last:pr-0"
-              >
-                <h3 className="flex items-baseline gap-3 text-lead font-bold">
+              <li key={step.title}>
+                <div className="photo aspect-4/3">
+                  <Image
+                    src={step.image.src}
+                    alt={step.image.alt}
+                    fill
+                    sizes="(min-width: 1024px) 270px, 45vw"
+                    quality={80}
+                    className="object-cover"
+                  />
+                </div>
+                <h3 className="mt-4 flex items-baseline gap-2 text-body font-bold lg:gap-3 lg:text-lead">
                   <span className="text-small font-normal tabular-nums tracking-normal text-ink-faint">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   {step.title}
                 </h3>
-                <p className="mt-1 text-small text-ink-soft lg:pl-[calc(2ch+0.75rem)]">
-                  {step.detail}
-                </p>
+                <p className="mt-1 text-small text-ink-soft">{step.detail}</p>
               </li>
             ))}
           </ol>
